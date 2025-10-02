@@ -1,0 +1,212 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Taghazout Surf</title>
+  <link href="https://fonts.googleapis.com/css2?family=Zeyada&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="surf.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <ul>
+      <li><a href="#" class="active">Accueil</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#programme">Programme</a></li>
+      <li><a href="#localisation">Localisation</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="video-background">
+    <video autoplay muted loop playsinline>
+      <source src="taghazout-video.mp4" type="video/mp4" />
+      Votre navigateur ne supporte pas la vidéo.
+    </video>
+  </div>
+
+  <div class="center-content">
+    <h1>Taghazout Surf Expo 2025</h1>
+    <button class="date-btn" disabled>4–6 octobre 2025</button>
+    <br />
+    <a href="#" class="event-btn">Découvrir l'événement</a>
+  </div>
+
+  <section id="apropos" class="section">
+    <h2>À propos</h2>
+    <p>Présentation de l’événement :</p>
+    <p>Taghazout Surf Expo est une compétition sportive réunissant les clubs de surf locaux et régionaux. Cet événement se déroule à Taghazout, un spot mythique du surf, et met en compétition les meilleurs riders dans une ambiance conviviale et sportive.</p>
+    <p>Objectif :</p>
+    <p>L’objectif principal est de promouvoir le surf au sein des clubs, de renforcer l’esprit d’équipe et la solidarité entre les surfeurs, tout en mettant en avant le talent local. Cette compétition vise également à encourager la pratique du surf chez les jeunes et à valoriser la région comme un haut lieu du surf.</p>
+    <p>Activités proposées :</p>
+    <ul>
+      <li>Compétition entre clubs de surf avec plusieurs épreuves et catégories adaptées à tous les niveaux.</li>
+      <li>Sessions d’entraînement et démonstrations ouvertes au public.</li>
+      <li>Ateliers de sensibilisation à la protection de l’environnement marin et aux bonnes pratiques de surf.</li>
+      <li>Moments d’échange et de convivialité entre participants, familles, et passionnés.</li>
+    </ul>
+  </section>
+
+  <section id="aprwether" class="section"> 
+    <p>ⴰⵙⵖⵏ ⵏ ⵜⴰⴳⵀⴰⵣⵓⵜ :</p>
+    <p>ⵜⴰⵖⴰⵣⵓⵜ ⵙⵓⵔⴼ ⴻⴱⵓⵜ — ⵉⵏⵏⴰⴴ </p>
+    <p>ⵓⵙⵉⴳⴰⵎ ⴰⵙⵔⴼ ⵏ ⴰⵙⵉⴷⵉⴷⵉⵏ ⵏ ⵣⵉⵡⴰⵔ ⵓⵙⵙⵉⵏ ⵓⵙⵉⴷⴷⵓⵔ ⵏ ⵉⵎⴰⵣⵣⵓⵔⵉⵏ ⵓⵏⵉⵎⵎⴰⵔⵏ.</p>
+
+  <p>ⵉⵙⵙⵏⴰⵏ ⵏ ⵉⵎⵙⵙⴰⵔⵓⵏ ⵓⵙⴷⵓⵔⵉⵏ ⵏ ⵏⴰⵎⵓⴷⴷⴰⵙ ⵓⴷⴷⵓⵔⵉⵏ.</p>
+
+  <p>ⴰⵙⵔⴼⵓⵏ ⵏ ⵙⵉⵏⵙⵉⵍⴰⵏ ⵏ ⴰⵎⴰⵣⵣⵓⵔ ⵏ ⵓⵙⴷⵓⵔⵉ ⵓⵎⴰⵙⵉⵏ ⵏ ⵎⴰⵢⵢⵓⵔ ⵏ ⵓⵙⵙⵉⵏ.</p>
+
+  <p>ⴰⵎⴰⵣⵎⵓⵔ ⵏ ⵓⵙⵏⵙⴰⵏ ⵓⵎⴰⵏⵉ ⵓⵙⵉⵏⴰⵡⵏ ⴷ ⵓⵎⵏⵙⴰ ⵓⵙⴷⵓⵔⵉⵏ ⵓⵎⴰⵙⵉⵏ ⵓⵙⵎⴰⵏ ⴷ ⵉⵎⵙⴰⵎⵎⴰⵏ.</p>
+    <div id="weather-widget"> 
+      <p id="temperature"></p>
+      <p id="description"></p>
+      <p id="humidity"></p> 
+      <p id="wind"></p> 
+    </div>
+  </section>
+  <section id="programme" class="section">
+  <h2>Programme</h2>
+  <table cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+    <thead>
+      <tr>
+        <th>Jour</th>
+        <th>Horaire</th>
+        <th>Activité</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Jour 1 -->
+      <tr>
+        <td rowspan="7">Jour 1 : Accueil & ouverture</td>
+        <td>09h00 – 11h00</td>
+        <td>Accueil, inscription et briefing</td>
+      </tr>
+      <tr>
+        <td>11h00 – 12h00</td>
+        <td>Cérémonie d’ouverture</td>
+      </tr>
+      <tr>
+        <td>12h00 – 14h00</td>
+        <td>Déjeuner libre</td>
+      </tr>
+      <tr>
+        <td>14h00 – 17h00</td>
+        <td>Sessions d’entraînement</td>
+      </tr>
+      <tr>
+        <td>17h00 – 18h00</td>
+        <td>Atelier environnement marin</td>
+      </tr>
+      <tr>
+        <td>18h00 – 19h00</td>
+        <td>Réunion technique</td>
+      </tr>
+      <tr>
+        <td>20h00</td>
+        <td>Dîner collectif / soirée</td>
+      </tr>
+      <tr>
+        <td rowspan="7">Jour 2 : Phase qualificative</td>
+        <td>08h00 – 09h00</td>
+        <td>Briefing matinal</td>
+      </tr>
+      <tr>
+        <td>09h00 – 13h00</td>
+        <td>Manches qualificatives</td>
+      </tr>
+      <tr>
+        <td>13h00 – 14h30</td>
+        <td>Pause déjeuner</td>
+      </tr>
+      <tr>
+        <td>14h30 – 17h30</td>
+        <td>Expositions d'équipements</td>
+      </tr>
+      <tr>
+        <td>17h30 – 18h00</td>
+        <td>Annonce résultats provisoires</td>
+      </tr>
+      <tr>
+        <td>18h00 – 19h00</td>
+        <td>Atelier technique surf</td>
+      </tr>
+      <tr>
+        <td>Soirée libre</td>
+        <td>—</td>
+      </tr>
+
+      <!-- Jour 3 -->
+      <tr>
+        <td rowspan="7">Jour 3 : Demi-finales & finales</td>
+        <td>08h00 – 09h00</td>
+        <td>Briefing & échauffement</td>
+      </tr>
+      <tr>
+        <td>09h00 – 12h00</td>
+        <td>Demi-finales</td>
+      </tr>
+      <tr>
+        <td>12h00 – 14h00</td>
+        <td>Pause déjeuner</td>
+      </tr>
+      <tr>
+        <td>14h00 – 17h00</td>
+        <td>Finales & remise des prix</td>
+      </tr>
+      <tr>
+        <td>17h00 – 18h00</td>
+        <td>Cérémonie de clôture</td>
+      </tr>
+      <tr>
+        <td>18h00 – 20h00</td>
+        <td>Cocktail & convivialité</td>
+      </tr>
+      <tr>
+        <td>Soirée festival</td>
+        <td>Optionnelle</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+  </section>
+
+  <section id="localisation" class="section">
+    <h2>Localisation & Conditions</h2>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3436.1269112883047!2d-9.713638725013714!3d30.545718224675067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdb24d4538db0173%3A0x3d5bf22fe7d11aca!2sTaghazout!5e0!3m2!1sfr!2sma!4v1759396750124!5m2!1sfr!2sma" 
+      width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div class="content-container">
+      <div class="weather-box" id="weather-box">
+        <div id="weather-content">Chargement des données...</div>
+      </div>
+      <p>
+        L’événement <strong>Taghazout Surf 2025</strong> se déroulera du <strong>4 au 6 octobre</strong> dans l’exceptionnelle région de <strong>Taghazout</strong>, située entre <strong>Aourir</strong> et <strong>Aït Tamri</strong>, au cœur de la côte Atlantique marocaine. Ce littoral, célèbre pour ses plages dorées et ses vagues légendaires, accueille les passionnés de glisse sur des spots emblématiques tels que <strong>Taghazout</strong>, <strong>Tamraght</strong> et <strong>Imsouane</strong>. 
+        <br /><br />
+        Que vous soyez débutant ou rider confirmé, cet événement vous plonge dans l’univers authentique du surf marocain, entre nature sauvage et culture locale.
+        <br /><br />
+        <span class="highlight">Viens te challenger — premier arrivé, premier servi !</span> Prépare ta planche, rejoins-nous, et vis une expérience inoubliable au rythme des vagues.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <form>
+      <input type="text" name="nom" placeholder="Nom et prénom" required />
+      <br />
+      <input type="email" name="email" placeholder="Enter Email Here" required />
+      <br />
+      <button class="btn" type="submit">Envoyer</button>
+    </form>
+    <div class="contact">
+      <p>Email : taghazoutsurf@gmail.com</p>
+      <p>Téléphone : 0528 25 33 20</p>
+    </div>
+  </section>
+
+  <script src="surfjava.js"></script>
+</body>
+</html>
+
